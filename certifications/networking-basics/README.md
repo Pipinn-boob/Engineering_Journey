@@ -52,7 +52,7 @@ use the module to verify and deepen it.
 - [x] Module 2: Network Components, Types, and Connections ✅ 2026-12-07
 - [x] Module 3: Wireless and Mobile Networks ✅ 2026-12-07
 - [x] Module 4: Build a Home Network ✅ 2026-12-07
-- [x] **Checkpoint Exam: Build a Small Network** ✅ passed 2026-12-07 — score: not recorded
+- [x] **Checkpoint Exam: Build a Small Network** ✅ passed 2026-12-07 — score: 80% (1st attempt) → aced on retake
 
 ### Part 2 — How data moves
 
@@ -117,7 +117,7 @@ layer details).
 
 | Date | Assessment | Score | Takeaway |
 | ---- | ---------- | ----- | -------- |
-| 2026-12-07 | Checkpoint Exam: Build a Small Network | PASS | First checkpoint cleared after Modules 1–4 — takeaway to be added at the next session. |
+| 2026-12-07 | Checkpoint Exam: Build a Small Network | 80% (1st attempt) → aced on retake | The interactive NetAcad site (structured content, labs, instant feedback) made Part 1 much easier to learn than studying alone would have been — a point for keeping structured platforms in the plan before attempting CCNA self-study. |
 
 ## When the course is complete
 
