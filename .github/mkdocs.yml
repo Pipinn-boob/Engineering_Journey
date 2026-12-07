@@ -72,7 +72,9 @@ nav:
       - Subnet calculator: projects/subnet-calculator/README.md
   - Labs:
       - Lab plan (Wireshark & Packet Tracer): labs/README.md
-  - Certifications: certifications/README.md
+  - Certifications:
+      - Roadmap: certifications/README.md
+      - Networking Basics tracker: certifications/networking-basics/README.md
   - Learning docs:
       - Skills matrix: docs/skills-matrix.md
       - Interview prep: docs/interview-prep.md

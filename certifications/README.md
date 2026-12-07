@@ -6,7 +6,7 @@ approximate and change — always confirm on the official page before booking.
 
 | # | Certification | Provider | Approx. cost | Status | Target |
 | - | ------------- | -------- | ------------ | ------ | ------ |
-| 1 | Networking Basics | Cisco Networking Academy | Free | Planned | Dec 2026 |
+| 1 | Networking Basics | Cisco Networking Academy | Free | 🚧 [In progress](networking-basics/README.md) — started 2026-11-25 | Dec 2026 – Jan 2027 |
 | 2 | Networking Devices & Initial Configuration | Cisco Networking Academy | Free | Planned | Jan 2027 |
 | 3 | Introduction to Cybersecurity | Cisco Networking Academy | Free | Planned | Feb 2027 |
 | 4 | Huawei ICT Competition (university round) | Huawei | Free | Planned | ask the department for dates |

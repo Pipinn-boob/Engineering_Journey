@@ -45,7 +45,7 @@ The planned Wireshark and Packet Tracer lab series are mapped out in [labs](labs
 
 ## Certifications
 
-The study path (free Cisco NetAcad courses first, then MTCNA and CCNA) lives in [certifications](certifications/README.md).
+The study path (free Cisco NetAcad courses first, then MTCNA and CCNA) lives in [certifications](certifications/README.md). Networking Basics is now in progress — follow the [tracker](certifications/networking-basics/README.md).
 
 ## Docs & Planning
 

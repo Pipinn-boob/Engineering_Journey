@@ -26,8 +26,8 @@
 - [ ] GitHub presence: publish the profile README (draft in
       [profile-readme.md](profile-readme.md)), pin repositories, set the
       repo description and topics
-- [ ] Enroll in Cisco NetAcad *Networking Basics*
-      ([certifications](../certifications/README.md) #1)
+- [x] Enroll in Cisco NetAcad *Networking Basics* — started 2026-11-25;
+      follow the [tracker](../certifications/networking-basics/README.md)
 - [ ] Lab: DNS capture write-up ([labs](../labs/README.md))
 - [ ] Lab: DHCP DORA capture write-up
 - [ ] Rehearse the first ten questions in
