@@ -24,10 +24,10 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 1 / 17 — Module 1 ✅ (2026-12-07) |
+| Modules completed | 3 / 17 — Modules 1–3 ✅ (2026-12-07) |
 | Checkpoint exams passed | 0 / 5 |
 | Final exam | Not taken |
-| Hours logged | ~3 of ~22 |
+| Hours logged | ~7 of ~22 |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -49,8 +49,8 @@ use the module to verify and deepen it.
 ### Part 1 — Getting connected
 
 - [x] Module 1: Communication in a Connected World ✅ 2026-12-07
-- [ ] Module 2: Network Components, Types, and Connections
-- [ ] Module 3: Wireless and Mobile Networks
+- [x] Module 2: Network Components, Types, and Connections ✅ 2026-12-07
+- [x] Module 3: Wireless and Mobile Networks ✅ 2026-12-07
 - [ ] Module 4: Build a Home Network
 - [ ] **Checkpoint Exam: Build a Small Network** — score:
 
@@ -108,7 +108,9 @@ layer details).
 | Date | Session | Time | What I learned / notes |
 | ---- | ------- | ---- | ---------------------- |
 | 2026-11-25 | Enrolled and started the course; built this tracker. | ~1 h (estimate) | NetAcad courses issue digital badges and the course counts toward the Network Technician career path. |
-| 2026-12-07 | Completed Module 1: Communication in a Connected World. | ~2 h (estimate) | Data transmission, bandwidth vs throughput, network types — the vocabulary the rest of the course builds on. Next: Module 2, Network Components, Types, and Connections. |
+| 2026-12-07 | Completed Module 1: Communication in a Connected World. | ~2 h (estimate) | Data transmission, bandwidth vs throughput, network types — the vocabulary the rest of the course builds on. |
+| 2026-12-07 | Completed Module 2: Network Components, Types, and Connections. | ~2 h (estimate) | Clients vs servers, network components, and ISP connectivity options. No notes section exists for this yet — candidate for a new section in the networking notes. Next: Module 3, Wireless and Mobile Networks. |
+| 2026-12-07 | Completed Module 3: Wireless and Mobile Networks. | ~2 h (estimate) | Wireless standards, wireless components, and mobile connectivity — stays on the notes gap list. Next: Module 4, Build a Home Network — the last module before the first checkpoint exam. |
 
 ## Checkpoint & quiz scores
 
