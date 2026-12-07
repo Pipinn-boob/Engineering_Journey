@@ -25,9 +25,9 @@ Course facts (verified against the official page):
 | Item | Status |
 | ---- | ------ |
 | Modules completed | 4 / 17 — Modules 1–4 ✅ (2026-12-07) · Part 1 complete |
-| Checkpoint exams passed | 0 / 5 |
+| Checkpoint exams passed | 1 / 5 — Build a Small Network ✅ (2026-12-07) |
 | Final exam | Not taken |
-| Hours logged | ~9 of ~22 |
+| Hours logged | ~10 of ~22 |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -52,7 +52,7 @@ use the module to verify and deepen it.
 - [x] Module 2: Network Components, Types, and Connections ✅ 2026-12-07
 - [x] Module 3: Wireless and Mobile Networks ✅ 2026-12-07
 - [x] Module 4: Build a Home Network ✅ 2026-12-07
-- [ ] **Checkpoint Exam: Build a Small Network** — score:
+- [x] **Checkpoint Exam: Build a Small Network** ✅ passed 2026-12-07 — score: not recorded
 
 ### Part 2 — How data moves
 
@@ -117,7 +117,7 @@ layer details).
 
 | Date | Assessment | Score | Takeaway |
 | ---- | ---------- | ----- | -------- |
-| — | — | — | — |
+| 2026-12-07 | Checkpoint Exam: Build a Small Network | PASS | First checkpoint cleared after Modules 1–4 — takeaway to be added at the next session. |
 
 ## When the course is complete
 
