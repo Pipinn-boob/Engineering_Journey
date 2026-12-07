@@ -1,0 +1,127 @@
+# Networking Basics — Progress Tracker
+
+Live tracker for the Cisco Networking Academy **Networking Basics** course
+(roadmap #1 in the [certifications plan](../README.md)).
+
+Course facts (verified against the official page):
+
+| Fact | Value |
+| ---- | ----- |
+| Provider | Cisco Networking Academy (netacad.com) |
+| Cost | Free |
+| Format | Self-paced, online |
+| Length | ~22 hours |
+| Structure | 17 modules + 5 checkpoint exams + 1 final exam |
+| Hands-on | 13 labs (Cisco Packet Tracer simulations) |
+| Outcome | Digital badge (shareable on LinkedIn/CV); aligns with **CCST Networking** |
+| Enrolled | 2026-11-25 |
+| Target completion | mid-January 2027 (~4 h/week) |
+
+> Heads-up: NetAcad has scheduled maintenance on **11 December 2026,
+> 01:30–04:30 UTC** — the platform may be unreachable in that window.
+
+## Progress snapshot
+
+| Item | Status |
+| ---- | ------ |
+| Modules completed | 1 / 17 — Module 1 ✅ (2026-12-07) |
+| Checkpoint exams passed | 0 / 5 |
+| Final exam | Not taken |
+| Hours logged | ~3 of ~22 |
+| Badge | Not earned yet |
+
+## How to log a session (the ritual)
+
+1. Tick the modules you completed and update the snapshot above.
+2. Add one row to the study journal — date, what you did, time, one thing
+   you learned.
+3. For every checkpoint exam: record the score and one takeaway, whatever
+   the result. A wrong answer you can explain is worth more than a lucky
+   right one.
+4. Commit with a message like `Study log: Networking Basics modules 2–3`.
+
+## Module checklist
+
+Modules that link to [my networking notes](../../networking_basics/README.md)
+already have a head start — read the notes section before the module, then
+use the module to verify and deepen it.
+
+### Part 1 — Getting connected
+
+- [x] Module 1: Communication in a Connected World ✅ 2026-12-07
+- [ ] Module 2: Network Components, Types, and Connections
+- [ ] Module 3: Wireless and Mobile Networks
+- [ ] Module 4: Build a Home Network
+- [ ] **Checkpoint Exam: Build a Small Network** — score:
+
+### Part 2 — How data moves
+
+- [ ] Module 5: Communication Principles
+- [ ] Module 6: Network Media
+- [ ] Module 7: The Access Layer
+- [ ] **Checkpoint Exam: Network Access** — score:
+
+### Part 3 — IP addressing
+
+- [ ] Module 8: The Internet Protocol
+- [ ] Module 9: IPv4 and Network Segmentation
+- [ ] Module 10: IPv6 Addressing Formats and Rules
+- [ ] Module 11: Dynamic Addressing with DHCP
+- [ ] **Checkpoint Exam: The Internet Protocol** — score:
+
+### Part 4 — Moving between networks
+
+- [ ] Module 12: Gateways to Other Networks
+- [ ] Module 13: The ARP Process
+- [ ] Module 14: Routing Between Networks
+- [ ] **Checkpoint Exam: Communication Between Networks** — score:
+
+### Part 5 — Transport, applications, tools
+
+- [ ] Module 15: TCP and UDP
+- [ ] Module 16: Application Layer Services
+- [ ] Module 17: Network Testing Utilities
+- [ ] **Checkpoint Exam: Protocols for Specific Tasks** — score:
+- [ ] **Networking Basics Course Final Exam** — score:
+
+### Where my notes already cover a module
+
+| Module | My notes | Notes section |
+| ------ | -------- | ------------- |
+| 8 | IP addressing basics | [§1](../../networking_basics/README.md#1-ip-addresses) |
+| 9 | IPv4 types & segmentation | [§1](../../networking_basics/README.md#1-ip-addresses), [§11](../../networking_basics/README.md#11-private-and-public-ip-addresses) |
+| 10 | IPv6 formats | [§1](../../networking_basics/README.md#1-ip-addresses) (IPv6) |
+| 11 | DHCP and DORA | [§4](../../networking_basics/README.md#4-dhcp), [§12](../../networking_basics/README.md#12-dynamic-host-configuration-protocol-dhcp) |
+| 12 | Gateways and NAT | [§10](../../networking_basics/README.md#10-network-address-translation-nat), [§13](../../networking_basics/README.md#13-nat-and-security) |
+| 13 | ARP and MAC | [§2](../../networking_basics/README.md#2-mac-addresses), [§7](../../networking_basics/README.md#7-osi-model) |
+| 14 | Routing between networks | [§7](../../networking_basics/README.md#7-osi-model) (Layer 3) |
+| 15 | TCP and UDP | [§5](../../networking_basics/README.md#5-tcp-vs-udp), [§7](../../networking_basics/README.md#7-osi-model) (Layer 4) |
+| 16 | Application layer services | [§3](../../networking_basics/README.md#3-dns), [§7](../../networking_basics/README.md#7-osi-model) (Layer 7) |
+| 17 | Testing utilities | [§6](../../networking_basics/README.md#6-basic-networking-commands) |
+
+New topics with no notes yet (write a section after the module): Module 3
+(wireless and mobile), Module 6 (network media), Module 7 (Ethernet access
+layer details).
+
+## Study journal
+
+| Date | Session | Time | What I learned / notes |
+| ---- | ------- | ---- | ---------------------- |
+| 2026-11-25 | Enrolled and started the course; built this tracker. | ~1 h (estimate) | NetAcad courses issue digital badges and the course counts toward the Network Technician career path. |
+| 2026-12-07 | Completed Module 1: Communication in a Connected World. | ~2 h (estimate) | Data transmission, bandwidth vs throughput, network types — the vocabulary the rest of the course builds on. Next: Module 2, Network Components, Types, and Connections. |
+
+## Checkpoint & quiz scores
+
+| Date | Assessment | Score | Takeaway |
+| ---- | ---------- | ----- | -------- |
+| — | — | — | — |
+
+## When the course is complete
+
+- [ ] Claim the Cisco Networking Academy digital badge (Credly)
+- [ ] Add the badge to the [certifications roadmap](../README.md) "Earned" table
+- [ ] Add it to LinkedIn (Certifications + a short post)
+- [ ] Update the [résumé](../../docs/resume-template.md) certifications line
+- [ ] Update the [skills matrix](../../docs/skills-matrix.md) networking row
+- [ ] Start the next course on the roadmap: *Networking Devices & Initial
+      Configuration*
