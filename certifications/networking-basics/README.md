@@ -24,10 +24,10 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 4 / 17 — Modules 1–4 ✅ (2026-12-07) · Part 1 complete |
+| Modules completed | 5 / 17 — Modules 1–5 ✅ (latest 2026-12-08) · Part 2 underway |
 | Checkpoint exams passed | 1 / 5 — Build a Small Network ✅ (2026-12-07) |
 | Final exam | Not taken |
-| Hours logged | ~10 of ~22 |
+| Hours logged | ~12 of ~22 |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -56,7 +56,7 @@ use the module to verify and deepen it.
 
 ### Part 2 — How data moves
 
-- [ ] Module 5: Communication Principles
+- [x] Module 5: Communication Principles ✅ 2026-12-08
 - [ ] Module 6: Network Media
 - [ ] Module 7: The Access Layer
 - [ ] **Checkpoint Exam: Network Access** — score:
@@ -112,6 +112,7 @@ layer details).
 | 2026-12-07 | Completed Module 2: Network Components, Types, and Connections. | ~2 h (estimate) | Clients vs servers, network components, and ISP connectivity options. No notes section exists for this yet — candidate for a new section in the networking notes. Next: Module 3, Wireless and Mobile Networks. |
 | 2026-12-07 | Completed Module 3: Wireless and Mobile Networks. | ~2 h (estimate) | Wireless standards, wireless components, and mobile connectivity — stays on the notes gap list. Next: Module 4, Build a Home Network — the last module before the first checkpoint exam. |
 | 2026-12-07 | Completed Module 4: Build a Home Network. | ~2 h (estimate) | Home network planning, wireless router configuration and securing the network — closest module so far to the Packet Tracer labs. Next: **Checkpoint Exam: Build a Small Network** — first score row in this tracker. |
+| 2026-12-08 | Completed Module 5: Communication Principles. | ~2 h (estimate) | Protocols, standards organizations, and network communication models — connects directly to the OSI/TCP-IP notes (§7, §8). Next: Module 6, Network Media — already flagged for a notes section. |
 
 ## Checkpoint & quiz scores
 
