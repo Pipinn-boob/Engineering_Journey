@@ -25,9 +25,9 @@ Course facts (verified against the official page):
 | Item | Status |
 | ---- | ------ |
 | Modules completed | 7 / 17 — Modules 1–7 ✅ (latest 2026-12-09) · Part 2 nearly done |
-| Checkpoint exams passed | 1 / 5 — Build a Small Network ✅ (2026-12-07) |
+| Checkpoint exams passed | 2 / 5 — Build a Small Network ✅ · Network Access ✅ (2026-12-09) |
 | Final exam | Not taken |
-| Hours logged | ~16 of ~22 |
+| Hours logged | ~18 of ~22 |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -59,7 +59,7 @@ use the module to verify and deepen it.
 - [x] Module 5: Communication Principles ✅ 2026-12-08
 - [x] Module 6: Network Media ✅ 2026-12-08
 - [x] Module 7: The Access Layer ✅ 2026-12-09
-- [ ] **Checkpoint Exam: Network Access** — score:
+- [x] **Checkpoint Exam: Network Access** ✅ 2026-12-09 — score: 76% → 86% → 100%
 
 ### Part 3 — IP addressing
 
@@ -115,12 +115,14 @@ layer details).
 | 2026-12-08 | Completed Module 5: Communication Principles. | ~2 h (estimate) | Protocols, standards organizations, and network communication models — connects directly to the OSI/TCP-IP notes (§7, §8). Next: Module 6, Network Media — already flagged for a notes section. |
 | 2026-12-08 | Completed Module 6: Network Media. | ~2 h (estimate) | Copper, fiber, and wireless media and their trade-offs — notes section still to write (flagged in the gap list). Next: Module 7, The Access Layer, then Checkpoint Exam: Network Access. |
 | 2026-12-09 | Completed Module 7: The Access Layer. | ~2 h (estimate) | Ethernet frames, encapsulation, and switch forwarding — extends networking notes §7 (Layer 2) and §2 (MAC). Notes section for Modules 6–7 to be written before the checkpoint. Next: **Checkpoint Exam: Network Access** — score row #2. |
+| 2026-12-09 | Checkpoint Exam: Network Access — three attempts until the perfect score. | ~2 h (estimate) | Layer functions (Internet vs Transport especially) clicked through repeated practice. Part 2 complete once the notes section for Modules 6–7 is written. Next: Part 3 — IP addressing (Modules 8–11), where the notes already give a head start. |
 
 ## Checkpoint & quiz scores
 
 | Date | Assessment | Score | Takeaway |
 | ---- | ---------- | ----- | -------- |
 | 2026-12-07 | Checkpoint Exam: Build a Small Network | 80% (1st attempt) → aced on retake | The interactive NetAcad site (structured content, labs, instant feedback) made Part 1 much easier to learn than studying alone would have been — a point for keeping structured platforms in the plan before attempting CCNA self-study. |
+| 2026-12-09 | Checkpoint Exam: Network Access | 76% → 86% → 100% | The functions of the different OSI and TCP/IP layers were confusing at first — especially the Internet and Transport layers — but with enough practice and revision it gets better. Action item: add a side-by-side layer-mapping table to notes §8. |
 
 ## When the course is complete
 
