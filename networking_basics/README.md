@@ -708,10 +708,10 @@ A laptop with the private IP address `192.168.100.107` sends a request to Google
 
 ```text
 Before NAT:
-  Source IP: 192.168.100.107
+ Source IP: 192.168.100.107
 
 After NAT:
-  Source IP: 203.0.113.50
+ Source IP: 203.0.113.50
 ```
 
 Google responds to the router's public IP address, and the router uses its NAT table to forward the response to the correct device on the local network.
@@ -779,11 +779,11 @@ A router cannot normally forward the same public IP and public port combination 
 
 ```text
 Public Port 80
-      ↓
+ ↓
 192.168.100.107:80
 
 Public Port 8080
-      ↓
+ ↓
 192.168.100.120:80
 ```
 
@@ -793,9 +793,9 @@ A port forwarding rule can map an external/public port to a different internal p
 
 ```text
 Public IP:8080
-      ↓
-    Router
-      ↓
+ ↓
+ Router
+ ↓
 192.168.100.120:80
 ```
 
@@ -807,11 +807,11 @@ Without a port-forwarding rule, an unsolicited incoming connection normally has 
 
 ```text
 Public:2222
-      ↓
-    Router
-      ↓
+ ↓
+ Router
+ ↓
 ❌ No forwarding rule
-      ↓
+ ↓
 Packet dropped
 ```
 
@@ -819,7 +819,7 @@ A configured rule provides the destination:
 
 ```text
 Public:2222
-      ↓
+ ↓
 192.168.100.120:22
 ```
 
@@ -981,8 +981,8 @@ The `tracert` (Windows) and `traceroute` (Linux/macOS) commands show the path th
 Example:
 
 ```bash
-tracert 8.8.8.8     # Windows
-traceroute 8.8.8.8  # Linux / macOS
+tracert 8.8.8.8 # Windows
+traceroute 8.8.8.8 # Linux / macOS
 ```
 
 Each numbered line represents a hop (a router or network device that forwards the packet).
@@ -998,8 +998,8 @@ Traceroute is useful for:
 Displays the local IP configuration, such as the IP address, subnet mask, and default gateway.
 
 ```bash
-ipconfig  # Windows
-ip addr   # Linux
+ipconfig # Windows
+ip addr # Linux
 ```
 
 ### nslookup

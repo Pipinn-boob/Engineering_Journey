@@ -24,8 +24,8 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 7 / 17 — Modules 1–7 ✅ (latest 2026-12-09) · Part 2 nearly done |
-| Checkpoint exams passed | 2 / 5 — Build a Small Network ✅ · Network Access ✅ (2026-12-09) |
+| Modules completed | 7 / 17 — Modules 1–7 complete (latest 2026-12-09) · Part 2 nearly done |
+| Checkpoint exams passed | 2 / 5 — Build a Small Network · Network Access (2026-12-09) |
 | Final exam | Not taken |
 | Hours logged | ~18 of ~22 |
 | Badge | Not earned yet |
@@ -34,10 +34,10 @@ Course facts (verified against the official page):
 
 1. Tick the modules you completed and update the snapshot above.
 2. Add one row to the study journal — date, what you did, time, one thing
-   you learned.
+ you learned.
 3. For every checkpoint exam: record the score and one takeaway, whatever
-   the result. A wrong answer you can explain is worth more than a lucky
-   right one.
+ the result. A wrong answer you can explain is worth more than a lucky
+ right one.
 4. Commit with a message like `Study log: Networking Basics modules 2–3`.
 
 ## Module checklist
@@ -48,18 +48,18 @@ use the module to verify and deepen it.
 
 ### Part 1 — Getting connected
 
-- [x] Module 1: Communication in a Connected World ✅ 2026-12-07
-- [x] Module 2: Network Components, Types, and Connections ✅ 2026-12-07
-- [x] Module 3: Wireless and Mobile Networks ✅ 2026-12-07
-- [x] Module 4: Build a Home Network ✅ 2026-12-07
-- [x] **Checkpoint Exam: Build a Small Network** ✅ passed 2026-12-07 — score: 80% (1st attempt) → aced on retake
+- [x] Module 1: Communication in a Connected World (2026-12-07)
+- [x] Module 2: Network Components, Types, and Connections (2026-12-07)
+- [x] Module 3: Wireless and Mobile Networks (2026-12-07)
+- [x] Module 4: Build a Home Network (2026-12-07)
+- [x] **Checkpoint Exam: Build a Small Network** passed 2026-12-07 — score: 80% (1st attempt) → aced on retake
 
 ### Part 2 — How data moves
 
-- [x] Module 5: Communication Principles ✅ 2026-12-08
-- [x] Module 6: Network Media ✅ 2026-12-08
-- [x] Module 7: The Access Layer ✅ 2026-12-09
-- [x] **Checkpoint Exam: Network Access** ✅ 2026-12-09 — score: 76% → 86% → 100%
+- [x] Module 5: Communication Principles (2026-12-08)
+- [x] Module 6: Network Media (2026-12-08)
+- [x] Module 7: The Access Layer (2026-12-09)
+- [x] **Checkpoint Exam: Network Access** (2026-12-09) — score: 76% → 86% → 100%
 
 ### Part 3 — IP addressing
 
@@ -143,4 +143,4 @@ themselves are arranged in the same order as the course:
 - [ ] Update the [résumé](../../docs/resume-template.md) certifications line
 - [ ] Update the [skills matrix](../../docs/skills-matrix.md) networking row
 - [ ] Start the next course on the roadmap: *Networking Devices & Initial
-      Configuration*
+ Configuration*

@@ -18,13 +18,13 @@ approximate and change — always confirm on the official page before booking.
 ## Why this order
 
 - The NetAcad courses are free, aligned with my degree, and issue
-  verifiable digital badges — HR filters often look for certificates before
-  anyone reads the projects.
+ verifiable digital badges — HR filters often look for certificates before
+ anyone reads the projects.
 - Kenyan ISPs and WISPs run a lot of MikroTik equipment, so MTCNA is the
-  cheapest paid certificate with genuine local demand.
+ cheapest paid certificate with genuine local demand.
 - CCNA is the recognized bar for network roles; the
-  [networking notes](../networking_basics/README.md) are already structured
-  around its topics.
+ [networking notes](../networking_basics/README.md) are already structured
+ around its topics.
 
 ## Earned (log them here when they arrive)
 
