@@ -88,20 +88,31 @@ use the module to verify and deepen it.
 
 | Module | My notes | Notes section |
 | ------ | -------- | ------------- |
-| 8 | IP addressing basics | [§1](../../networking_basics/README.md#1-ip-addresses) |
-| 9 | IPv4 types & segmentation | [§1](../../networking_basics/README.md#1-ip-addresses), [§11](../../networking_basics/README.md#11-private-and-public-ip-addresses) |
-| 10 | IPv6 formats | [§1](../../networking_basics/README.md#1-ip-addresses) (IPv6) |
-| 11 | DHCP and DORA | [§4](../../networking_basics/README.md#4-dhcp), [§12](../../networking_basics/README.md#12-dynamic-host-configuration-protocol-dhcp) |
-| 12 | Gateways and NAT | [§10](../../networking_basics/README.md#10-network-address-translation-nat), [§13](../../networking_basics/README.md#13-nat-and-security) |
-| 13 | ARP and MAC | [§2](../../networking_basics/README.md#2-mac-addresses), [§7](../../networking_basics/README.md#7-osi-model) |
-| 14 | Routing between networks | [§7](../../networking_basics/README.md#7-osi-model) (Layer 3) |
-| 15 | TCP and UDP | [§5](../../networking_basics/README.md#5-tcp-vs-udp), [§7](../../networking_basics/README.md#7-osi-model) (Layer 4) |
-| 16 | Application layer services | [§3](../../networking_basics/README.md#3-dns), [§7](../../networking_basics/README.md#7-osi-model) (Layer 7) |
-| 17 | Testing utilities | [§6](../../networking_basics/README.md#6-basic-networking-commands) |
+| 1 | Network types, bandwidth vs throughput | [§1](../../networking_basics/README.md#1-network-types-and-components) |
+| 2 | Components, client–server, ISP options | [§1](../../networking_basics/README.md#1-network-types-and-components) |
+| 3 | Wi-Fi standards, bands, security, mobile | [§2](../../networking_basics/README.md#2-wireless-and-mobile-networks) |
+| 4 | Building a secure home network | [§2](../../networking_basics/README.md#2-wireless-and-mobile-networks) |
+| 5 | Communication models and standards | [§3](../../networking_basics/README.md#3-osi-model), [§4](../../networking_basics/README.md#4-tcpip-model), [§7](../../networking_basics/README.md#7-the-access-layer-and-encapsulation) |
+| 6 | Copper, fiber, coax, wireless media | [§5](../../networking_basics/README.md#5-network-media) |
+| 7 | Access layer, Ethernet frame, encapsulation | [§6](../../networking_basics/README.md#6-mac-addresses), [§7](../../networking_basics/README.md#7-the-access-layer-and-encapsulation) |
+| 8 | IP addressing basics | [§8](../../networking_basics/README.md#8-ip-addresses) |
+| 9 | IPv4 types & segmentation | [§8](../../networking_basics/README.md#8-ip-addresses), [§9](../../networking_basics/README.md#9-private-and-public-ip-addresses) |
+| 10 | IPv6 formats | [§8](../../networking_basics/README.md#8-ip-addresses) (IPv6) |
+| 11 | DHCP and DORA | [§10](../../networking_basics/README.md#10-dhcp) |
+| 12 | Gateways and NAT | [§11](../../networking_basics/README.md#11-gateways-and-nat) |
+| 13 | ARP and MAC | [§6](../../networking_basics/README.md#6-mac-addresses), [§3](../../networking_basics/README.md#3-osi-model) |
+| 14 | Routing between networks | [§3](../../networking_basics/README.md#3-osi-model) (Layer 3) |
+| 15 | TCP and UDP | [§15](../../networking_basics/README.md#15-tcp-vs-udp), [§3](../../networking_basics/README.md#3-osi-model) (Layer 4) |
+| 16 | Application layer services | [§17](../../networking_basics/README.md#17-dns), [§3](../../networking_basics/README.md#3-osi-model) (Layer 7) |
+| 17 | Testing utilities | [§18](../../networking_basics/README.md#18-basic-networking-commands) |
 
-New topics with no notes yet (write a section after the module): Module 3
-(wireless and mobile), Module 6 (network media), Module 7 (Ethernet access
-layer details).
+Every module of Parts 1–2 now has a matching notes section, and the notes
+themselves are arranged in the same order as the course:
+[§1](../../networking_basics/README.md#1-network-types-and-components) covers Modules 1–2,
+[§2](../../networking_basics/README.md#2-wireless-and-mobile-networks) Modules 3–4,
+[§3](../../networking_basics/README.md#3-osi-model)–[§4](../../networking_basics/README.md#4-tcpip-model) Module 5,
+[§5](../../networking_basics/README.md#5-network-media) Module 6, and
+[§6](../../networking_basics/README.md#6-mac-addresses)–[§7](../../networking_basics/README.md#7-the-access-layer-and-encapsulation) Module 7.
 
 ## Study journal
 

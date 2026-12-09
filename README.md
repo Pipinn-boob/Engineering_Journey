@@ -23,7 +23,7 @@ My goal is to become a skilled engineer by consistently building projects and le
 
 | Area | Status | Notes |
 | ---- | ------ | ----- |
-| Networking | 🚧 In progress | [networking_basics](networking_basics/README.md) — IP addressing, MAC addresses, DNS, DHCP, TCP/UDP, networking commands, the OSI and TCP/IP models, ports, NAT, firewalls, port forwarding, and VPN basics |
+| Networking | 🚧 In progress | [networking_basics](networking_basics/README.md) — notes follow the Cisco course order: network types and components, wireless and mobile networks, the OSI and TCP/IP models, network media, MAC addresses and the access layer, IP addressing, private and public ranges, DHCP, gateways and NAT, firewalls, port forwarding, VPN, TCP/UDP, ports, DNS, and networking commands |
 | Python | 🚧 In progress | [subnet-calculator](projects/subnet-calculator/README.md) is the first Python project |
 | Git & GitHub | 🚧 In progress | This repository is the first exercise |
 | Linux | 🚧 In progress | [linux_basics](notes/linux_basics/README.md) — shell, filesystem, users and permissions, processes, pipes, networking commands — all demonstrated with live command output |
@@ -34,7 +34,7 @@ My goal is to become a skilled engineer by consistently building projects and le
 
 | Project | Status | What it is |
 | ------- | ------ | ---------- |
-| [subnet-calculator](projects/subnet-calculator/README.md) | ✅ v1.0 | Python CLI that computes network, broadcast, host range, and private/public scope for IPv4/IPv6 subnets — grown from sections 1 and 11 of the networking notes, with 22 tests and CI |
+| [subnet-calculator](projects/subnet-calculator/README.md) | ✅ v1.0 | Python CLI that computes network, broadcast, host range, and private/public scope for IPv4/IPv6 subnets — grown from sections 8 and 9 of the networking notes, with 22 tests and CI |
 | USSD service | Planned | Flask + Africa's Talking sandbox |
 | M-Pesa Daraja integration | Planned | Mock STK-push checkout in the Safaricom sandbox |
 | CDR analytics | Planned | Telecom Call Detail Records parsed and visualized with pandas |

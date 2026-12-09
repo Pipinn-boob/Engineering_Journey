@@ -4,8 +4,8 @@ A small command-line subnet calculator — Project #1 of the
 [Engineering Journey](../../index.md).
 
 It answers, for any IPv4 or IPv6 subnet, the questions posed in
-[section 1](../../networking_basics/README.md#1-ip-addresses) and
-[section 11](../../networking_basics/README.md#11-private-and-public-ip-addresses)
+[section 8](../../networking_basics/README.md#8-ip-addresses) and
+[section 9](../../networking_basics/README.md#9-private-and-public-ip-addresses)
 of my networking notes: network address, broadcast, usable host range,
 wildcard mask, and whether the range is private, public, or otherwise
 special (RFC 1918, CGNAT, TEST-NET, loopback, link-local, multicast).
