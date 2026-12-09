@@ -24,10 +24,10 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 6 / 17 — Modules 1–6 ✅ (latest 2026-12-08) · Part 2 underway |
+| Modules completed | 7 / 17 — Modules 1–7 ✅ (latest 2026-12-09) · Part 2 nearly done |
 | Checkpoint exams passed | 1 / 5 — Build a Small Network ✅ (2026-12-07) |
 | Final exam | Not taken |
-| Hours logged | ~14 of ~22 |
+| Hours logged | ~16 of ~22 |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -58,7 +58,7 @@ use the module to verify and deepen it.
 
 - [x] Module 5: Communication Principles ✅ 2026-12-08
 - [x] Module 6: Network Media ✅ 2026-12-08
-- [ ] Module 7: The Access Layer
+- [x] Module 7: The Access Layer ✅ 2026-12-09
 - [ ] **Checkpoint Exam: Network Access** — score:
 
 ### Part 3 — IP addressing
@@ -114,6 +114,7 @@ layer details).
 | 2026-12-07 | Completed Module 4: Build a Home Network. | ~2 h (estimate) | Home network planning, wireless router configuration and securing the network — closest module so far to the Packet Tracer labs. Next: **Checkpoint Exam: Build a Small Network** — first score row in this tracker. |
 | 2026-12-08 | Completed Module 5: Communication Principles. | ~2 h (estimate) | Protocols, standards organizations, and network communication models — connects directly to the OSI/TCP-IP notes (§7, §8). Next: Module 6, Network Media — already flagged for a notes section. |
 | 2026-12-08 | Completed Module 6: Network Media. | ~2 h (estimate) | Copper, fiber, and wireless media and their trade-offs — notes section still to write (flagged in the gap list). Next: Module 7, The Access Layer, then Checkpoint Exam: Network Access. |
+| 2026-12-09 | Completed Module 7: The Access Layer. | ~2 h (estimate) | Ethernet frames, encapsulation, and switch forwarding — extends networking notes §7 (Layer 2) and §2 (MAC). Notes section for Modules 6–7 to be written before the checkpoint. Next: **Checkpoint Exam: Network Access** — score row #2. |
 
 ## Checkpoint & quiz scores
 
