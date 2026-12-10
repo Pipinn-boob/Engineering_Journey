@@ -24,20 +24,20 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 5 / 17 — Modules 1–5 ✅ (latest 2026-12-08) · Part 2 underway |
-| Checkpoint exams passed | 1 / 5 — Build a Small Network ✅ (2026-12-07) |
+| Modules completed | 8 / 17 — Modules 1–8 complete (latest 2026-12-10) · Part 3 underway |
+| Checkpoint exams passed | 2 / 5 — Build a Small Network · Network Access (2026-12-09) |
 | Final exam | Not taken |
-| Hours logged | ~12 of ~22 |
+| Hours logged | ~20 of ~22 |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
 
 1. Tick the modules you completed and update the snapshot above.
 2. Add one row to the study journal — date, what you did, time, one thing
-   you learned.
+ you learned.
 3. For every checkpoint exam: record the score and one takeaway, whatever
-   the result. A wrong answer you can explain is worth more than a lucky
-   right one.
+ the result. A wrong answer you can explain is worth more than a lucky
+ right one.
 4. Commit with a message like `Study log: Networking Basics modules 2–3`.
 
 ## Module checklist
@@ -48,22 +48,22 @@ use the module to verify and deepen it.
 
 ### Part 1 — Getting connected
 
-- [x] Module 1: Communication in a Connected World ✅ 2026-12-07
-- [x] Module 2: Network Components, Types, and Connections ✅ 2026-12-07
-- [x] Module 3: Wireless and Mobile Networks ✅ 2026-12-07
-- [x] Module 4: Build a Home Network ✅ 2026-12-07
-- [x] **Checkpoint Exam: Build a Small Network** ✅ passed 2026-12-07 — score: 80% (1st attempt) → aced on retake
+- [x] Module 1: Communication in a Connected World (2026-12-07)
+- [x] Module 2: Network Components, Types, and Connections (2026-12-07)
+- [x] Module 3: Wireless and Mobile Networks (2026-12-07)
+- [x] Module 4: Build a Home Network (2026-12-07)
+- [x] **Checkpoint Exam: Build a Small Network** passed 2026-12-07 — score: 80% (1st attempt) → aced on retake
 
 ### Part 2 — How data moves
 
-- [x] Module 5: Communication Principles ✅ 2026-12-08
-- [ ] Module 6: Network Media
-- [ ] Module 7: The Access Layer
-- [ ] **Checkpoint Exam: Network Access** — score:
+- [x] Module 5: Communication Principles (2026-12-08)
+- [x] Module 6: Network Media (2026-12-08)
+- [x] Module 7: The Access Layer (2026-12-09)
+- [x] **Checkpoint Exam: Network Access** (2026-12-09) — score: 76% → 86% → 100%
 
 ### Part 3 — IP addressing
 
-- [ ] Module 8: The Internet Protocol
+- [x] Module 8: The Internet Protocol (2026-12-10)
 - [ ] Module 9: IPv4 and Network Segmentation
 - [ ] Module 10: IPv6 Addressing Formats and Rules
 - [ ] Module 11: Dynamic Addressing with DHCP
@@ -88,20 +88,31 @@ use the module to verify and deepen it.
 
 | Module | My notes | Notes section |
 | ------ | -------- | ------------- |
-| 8 | IP addressing basics | [§1](../../networking_basics/README.md#1-ip-addresses) |
-| 9 | IPv4 types & segmentation | [§1](../../networking_basics/README.md#1-ip-addresses), [§11](../../networking_basics/README.md#11-private-and-public-ip-addresses) |
-| 10 | IPv6 formats | [§1](../../networking_basics/README.md#1-ip-addresses) (IPv6) |
-| 11 | DHCP and DORA | [§4](../../networking_basics/README.md#4-dhcp), [§12](../../networking_basics/README.md#12-dynamic-host-configuration-protocol-dhcp) |
-| 12 | Gateways and NAT | [§10](../../networking_basics/README.md#10-network-address-translation-nat), [§13](../../networking_basics/README.md#13-nat-and-security) |
-| 13 | ARP and MAC | [§2](../../networking_basics/README.md#2-mac-addresses), [§7](../../networking_basics/README.md#7-osi-model) |
-| 14 | Routing between networks | [§7](../../networking_basics/README.md#7-osi-model) (Layer 3) |
-| 15 | TCP and UDP | [§5](../../networking_basics/README.md#5-tcp-vs-udp), [§7](../../networking_basics/README.md#7-osi-model) (Layer 4) |
-| 16 | Application layer services | [§3](../../networking_basics/README.md#3-dns), [§7](../../networking_basics/README.md#7-osi-model) (Layer 7) |
-| 17 | Testing utilities | [§6](../../networking_basics/README.md#6-basic-networking-commands) |
+| 1 | Network types, bandwidth vs throughput | [§1](../../networking_basics/README.md#1-network-types-and-components) |
+| 2 | Components, client–server, ISP options | [§1](../../networking_basics/README.md#1-network-types-and-components) |
+| 3 | Wi-Fi standards, bands, security, mobile | [§2](../../networking_basics/README.md#2-wireless-and-mobile-networks) |
+| 4 | Building a secure home network | [§2](../../networking_basics/README.md#2-wireless-and-mobile-networks) |
+| 5 | Communication models and standards | [§3](../../networking_basics/README.md#3-osi-model), [§4](../../networking_basics/README.md#4-tcpip-model), [§7](../../networking_basics/README.md#7-the-access-layer-and-encapsulation) |
+| 6 | Copper, fiber, coax, wireless media | [§5](../../networking_basics/README.md#5-network-media) |
+| 7 | Access layer, Ethernet frame, encapsulation | [§6](../../networking_basics/README.md#6-mac-addresses), [§7](../../networking_basics/README.md#7-the-access-layer-and-encapsulation) |
+| 8 | IP addressing basics | [§8](../../networking_basics/README.md#8-ip-addresses) |
+| 9 | IPv4 types & segmentation | [§8](../../networking_basics/README.md#8-ip-addresses), [§9](../../networking_basics/README.md#9-private-and-public-ip-addresses) |
+| 10 | IPv6 formats | [§8](../../networking_basics/README.md#8-ip-addresses) (IPv6) |
+| 11 | DHCP and DORA | [§10](../../networking_basics/README.md#10-dhcp) |
+| 12 | Gateways and NAT | [§11](../../networking_basics/README.md#11-gateways-and-nat) |
+| 13 | ARP and MAC | [§6](../../networking_basics/README.md#6-mac-addresses), [§3](../../networking_basics/README.md#3-osi-model) |
+| 14 | Routing between networks | [§3](../../networking_basics/README.md#3-osi-model) (Layer 3) |
+| 15 | TCP and UDP | [§15](../../networking_basics/README.md#15-tcp-vs-udp), [§3](../../networking_basics/README.md#3-osi-model) (Layer 4) |
+| 16 | Application layer services | [§17](../../networking_basics/README.md#17-dns), [§3](../../networking_basics/README.md#3-osi-model) (Layer 7) |
+| 17 | Testing utilities | [§18](../../networking_basics/README.md#18-basic-networking-commands) |
 
-New topics with no notes yet (write a section after the module): Module 3
-(wireless and mobile), Module 6 (network media), Module 7 (Ethernet access
-layer details).
+Every module of Parts 1–2 now has a matching notes section, and the notes
+themselves are arranged in the same order as the course:
+[§1](../../networking_basics/README.md#1-network-types-and-components) covers Modules 1–2,
+[§2](../../networking_basics/README.md#2-wireless-and-mobile-networks) Modules 3–4,
+[§3](../../networking_basics/README.md#3-osi-model)–[§4](../../networking_basics/README.md#4-tcpip-model) Module 5,
+[§5](../../networking_basics/README.md#5-network-media) Module 6, and
+[§6](../../networking_basics/README.md#6-mac-addresses)–[§7](../../networking_basics/README.md#7-the-access-layer-and-encapsulation) Module 7.
 
 ## Study journal
 
@@ -113,12 +124,17 @@ layer details).
 | 2026-12-07 | Completed Module 3: Wireless and Mobile Networks. | ~2 h (estimate) | Wireless standards, wireless components, and mobile connectivity — stays on the notes gap list. Next: Module 4, Build a Home Network — the last module before the first checkpoint exam. |
 | 2026-12-07 | Completed Module 4: Build a Home Network. | ~2 h (estimate) | Home network planning, wireless router configuration and securing the network — closest module so far to the Packet Tracer labs. Next: **Checkpoint Exam: Build a Small Network** — first score row in this tracker. |
 | 2026-12-08 | Completed Module 5: Communication Principles. | ~2 h (estimate) | Protocols, standards organizations, and network communication models — connects directly to the OSI/TCP-IP notes (§7, §8). Next: Module 6, Network Media — already flagged for a notes section. |
+| 2026-12-08 | Completed Module 6: Network Media. | ~2 h (estimate) | Copper, fiber, and wireless media and their trade-offs — notes section still to write (flagged in the gap list). Next: Module 7, The Access Layer, then Checkpoint Exam: Network Access. |
+| 2026-12-09 | Completed Module 7: The Access Layer. | ~2 h (estimate) | Ethernet frames, encapsulation, and switch forwarding — extends networking notes §7 (Layer 2) and §2 (MAC). Notes section for Modules 6–7 to be written before the checkpoint. Next: **Checkpoint Exam: Network Access** — score row #2. |
+| 2026-12-09 | Checkpoint Exam: Network Access — three attempts until the perfect score. | ~2 h (estimate) | Layer functions (Internet vs Transport especially) clicked through repeated practice. Part 2 complete once the notes section for Modules 6–7 is written. Next: Part 3 — IP addressing (Modules 8–11), where the notes already give a head start. |
+| 2026-12-10 | Completed Module 8: The Internet Protocol. | ~2 h (estimate) | How IP carries packets across networks end to end — notes §8 covered the addressing side, so the module slotted straight into place. Notes also restructured to follow the course order this week. Next: Module 9, IPv4 and Network Segmentation — notes §9 already in place. |
 
 ## Checkpoint & quiz scores
 
 | Date | Assessment | Score | Takeaway |
 | ---- | ---------- | ----- | -------- |
 | 2026-12-07 | Checkpoint Exam: Build a Small Network | 80% (1st attempt) → aced on retake | The interactive NetAcad site (structured content, labs, instant feedback) made Part 1 much easier to learn than studying alone would have been — a point for keeping structured platforms in the plan before attempting CCNA self-study. |
+| 2026-12-09 | Checkpoint Exam: Network Access | 76% → 86% → 100% | The functions of the different OSI and TCP/IP layers were confusing at first — especially the Internet and Transport layers — but with enough practice and revision it gets better. Action item: add a side-by-side layer-mapping table to notes §8. |
 
 ## When the course is complete
 
@@ -128,4 +144,4 @@ layer details).
 - [ ] Update the [résumé](../../docs/resume-template.md) certifications line
 - [ ] Update the [skills matrix](../../docs/skills-matrix.md) networking row
 - [ ] Start the next course on the roadmap: *Networking Devices & Initial
-      Configuration*
+ Configuration*

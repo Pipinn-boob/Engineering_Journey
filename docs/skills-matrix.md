@@ -6,7 +6,7 @@ this repository, and the matrix is updated at the end of each
 
 | Skill | Evidence | Level (self-assessed) | Next step |
 | ----- | -------- | --------------------- | --------- |
-| Networking fundamentals | [networking notes](../networking_basics/README.md) — 16 documented topics, lint-clean | Beginner–Intermediate | Cisco NetAcad Networking Basics ([tracker](../certifications/networking-basics/README.md)); Wireshark and Packet Tracer labs; CCNA path |
+| Networking fundamentals | [networking notes](../networking_basics/README.md) — 18 documented topics, lint-clean | Beginner–Intermediate | Cisco NetAcad Networking Basics ([tracker](../certifications/networking-basics/README.md)); Wireshark and Packet Tracer labs; CCNA path |
 | Technical writing | notes with a table of contents, cross-links and CI-enforced spelling | Beginner–Intermediate | publish the notes as a MkDocs site |
 | Python | [subnet-calculator](../projects/subnet-calculator/README.md) — CLI + pytest + CI | Beginner | weekly exercises; USSD service project |
 | Git & GitHub | branch workflow, pull requests, Actions CI in this repo | Beginner | git notes; first open-source contribution |

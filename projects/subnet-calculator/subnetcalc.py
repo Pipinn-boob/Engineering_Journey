@@ -4,8 +4,8 @@
 Project #1 of the Engineering Journey, grown directly out of the networking
 notes in networking_basics/README.md:
 
-- section 1  (IP addresses, subnet masks and /24 notation)
-- section 11 (private and public IP address ranges)
+- section 8  (IP addresses, subnet masks and /24 notation)
+- section 9 (private and public IP address ranges)
 
 Examples:
     python3 subnetcalc.py 192.168.100.107/24
@@ -21,7 +21,7 @@ import json
 import sys
 
 # Special-purpose IPv4 ranges, most specific first. The RFC 1918 entries come
-# from section 11 of the networking notes; the rest are the other ranges worth
+# from section 9 of the networking notes; the rest are the other ranges worth
 # knowing for interviews and real-world troubleshooting.
 IPV4_SPECIAL_RANGES: list[tuple[str, str]] = [
     ("0.0.0.0/8", "reserved (this network)"),

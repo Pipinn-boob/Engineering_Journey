@@ -44,7 +44,7 @@
 ## Days 61–90 (February)
 
 - [ ] Ship USSD service v1 (README + screenshots + what I learned)
-- [ ] Packet Tracer: NAT + port-forwarding lab — extends notes §10 and §15
+- [ ] Packet Tracer: NAT + port-forwarding lab — extends notes §11 and §13
 - [ ] Build the CV from [resume-template](resume-template.md) and send the
       first five attachment/internship requests from
       [target companies](target-companies.md)

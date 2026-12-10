@@ -46,7 +46,7 @@ def test_slash_32_is_a_single_host():
     assert host_range(net) == ("8.8.8.8", "8.8.8.8")
 
 
-# --- scope classification (section 11 of the notes) -------------------------
+# --- scope classification (section 9 of the notes) -------------------------
 
 @pytest.mark.parametrize(
     ("address", "expected"),
