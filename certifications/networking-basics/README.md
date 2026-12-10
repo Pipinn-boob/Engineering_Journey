@@ -24,10 +24,10 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 7 / 17 — Modules 1–7 complete (latest 2026-12-09) · Part 2 nearly done |
+| Modules completed | 8 / 17 — Modules 1–8 complete (latest 2026-12-10) · Part 3 underway |
 | Checkpoint exams passed | 2 / 5 — Build a Small Network · Network Access (2026-12-09) |
 | Final exam | Not taken |
-| Hours logged | ~18 of ~22 |
+| Hours logged | ~20 of ~22 |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -63,7 +63,7 @@ use the module to verify and deepen it.
 
 ### Part 3 — IP addressing
 
-- [ ] Module 8: The Internet Protocol
+- [x] Module 8: The Internet Protocol (2026-12-10)
 - [ ] Module 9: IPv4 and Network Segmentation
 - [ ] Module 10: IPv6 Addressing Formats and Rules
 - [ ] Module 11: Dynamic Addressing with DHCP
@@ -127,6 +127,7 @@ themselves are arranged in the same order as the course:
 | 2026-12-08 | Completed Module 6: Network Media. | ~2 h (estimate) | Copper, fiber, and wireless media and their trade-offs — notes section still to write (flagged in the gap list). Next: Module 7, The Access Layer, then Checkpoint Exam: Network Access. |
 | 2026-12-09 | Completed Module 7: The Access Layer. | ~2 h (estimate) | Ethernet frames, encapsulation, and switch forwarding — extends networking notes §7 (Layer 2) and §2 (MAC). Notes section for Modules 6–7 to be written before the checkpoint. Next: **Checkpoint Exam: Network Access** — score row #2. |
 | 2026-12-09 | Checkpoint Exam: Network Access — three attempts until the perfect score. | ~2 h (estimate) | Layer functions (Internet vs Transport especially) clicked through repeated practice. Part 2 complete once the notes section for Modules 6–7 is written. Next: Part 3 — IP addressing (Modules 8–11), where the notes already give a head start. |
+| 2026-12-10 | Completed Module 8: The Internet Protocol. | ~2 h (estimate) | How IP carries packets across networks end to end — notes §8 covered the addressing side, so the module slotted straight into place. Notes also restructured to follow the course order this week. Next: Module 9, IPv4 and Network Segmentation — notes §9 already in place. |
 
 ## Checkpoint & quiz scores
 
