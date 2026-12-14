@@ -82,4 +82,7 @@ nav:
       - Profile README draft: docs/profile-readme.md
       - Résumé template: docs/resume-template.md
       - Target companies: docs/target-companies.md
+      - Windows setup guide: docs/setup-windows.md
+      - VS Code workflow: docs/vscode-workflow.md
+      - Student perks checklist: docs/student-perks-checklist.md
       - How I work (CONTRIBUTING): CONTRIBUTING.md
