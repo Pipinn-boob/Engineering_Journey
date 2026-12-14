@@ -24,10 +24,10 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 9 / 17 — Modules 1–9 complete (latest 2026-12-14) · Part 3 underway |
+| Modules completed | 10 / 17 — Modules 1–10 complete (latest 2026-12-14) · Part 3 underway |
 | Checkpoint exams passed | 2 / 5 — Build a Small Network · Network Access (2026-12-09) |
 | Final exam | Not taken |
-| Hours logged | ~21 of ~22 |
+| Hours logged | ~22 spent · ~9 h remaining (official estimate) |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -65,7 +65,7 @@ use the module to verify and deepen it.
 
 - [x] Module 8: The Internet Protocol (2026-12-10)
 - [x] Module 9: IPv4 and Network Segmentation (2026-12-14)
-- [ ] Module 10: IPv6 Addressing Formats and Rules
+- [x] Module 10: IPv6 Addressing Formats and Rules (2026-12-14)
 - [ ] Module 11: Dynamic Addressing with DHCP
 - [ ] **Checkpoint Exam: The Internet Protocol** — score:
 
@@ -129,6 +129,7 @@ themselves are arranged in the same order as the course:
 | 2026-12-09 | Checkpoint Exam: Network Access — three attempts until the perfect score. | ~2 h (estimate) | Layer functions (Internet vs Transport especially) clicked through repeated practice. Part 2 complete once the notes section for Modules 6–7 is written. Next: Part 3 — IP addressing (Modules 8–11), where the notes already give a head start. |
 | 2026-12-10 | Completed Module 8: The Internet Protocol. | ~2 h (estimate) | How IP carries packets across networks end to end — notes §8 covered the addressing side, so the module slotted straight into place. Notes also restructured to follow the course order this week. Next: Module 9, IPv4 and Network Segmentation — notes §9 already in place. |
 | 2026-12-14 | Completed Module 9: IPv4 and Network Segmentation. | ~1 h (estimate) | Fast lane — notes §9 (private/public RFC 1918 scopes) pre-dated the module, and the subnet calculator already classifies scope. Segmentation reasoning matched the notes' subnetting sections. Next: Module 10, IPv6 Addressing Formats and Rules — notes §8 holds the IPv6 basics. |
+| 2026-12-14 | Completed Module 10: IPv6 Addressing Formats and Rules. | ~1 h (estimate) | Two modules in one day — the IPv6 basics in notes §8 (structure, prefix rules, address types) carried most of the weight; compression shorthand was the only genuinely new muscle. Next: Module 11, Dynamic Addressing with DHCP — notes §10 ready. |
 
 ## Checkpoint & quiz scores
 
