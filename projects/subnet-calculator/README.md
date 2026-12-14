@@ -39,6 +39,23 @@ scope           : private (RFC 1918)
 queried address : 192.168.100.107
 ```
 
+The point-to-point edge case (RFC 3021 — a /31 has no reserved network or
+broadcast address, so both addresses are usable):
+
+```text
+$ python3 subnetcalc.py 10.0.0.0/31
+network         : 10.0.0.0/31
+prefix length   : 31
+netmask         : 255.255.255.254
+wildcard mask   : 0.0.0.1
+broadcast       : 10.0.0.1
+first host      : 10.0.0.0
+last host       : 10.0.0.1
+total addresses : 2
+usable hosts    : 2
+scope           : private (RFC 1918)
+```
+
 The documentation-range example (the same TEST-NET-3 range used in the
 notes' NAT section):
 
@@ -55,6 +72,23 @@ total addresses : 256
 usable hosts    : 254
 scope           : documentation (TEST-NET-3, RFC 5737)
 queried address : 203.0.113.50
+```
+
+Machine-readable output for scripts (`--json` emits the same fields):
+
+```json
+{
+  "network": "8.8.8.8/32",
+  "prefix length": 32,
+  "netmask": "255.255.255.255",
+  "wildcard mask": "0.0.0.0",
+  "broadcast": "8.8.8.8",
+  "first host": "8.8.8.8",
+  "last host": "8.8.8.8",
+  "total addresses": 1,
+  "usable hosts": 1,
+  "scope": "public"
+}
 ```
 
 Invalid input exits with code 1 and a message on stderr:

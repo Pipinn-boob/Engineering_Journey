@@ -4,6 +4,8 @@ Welcome to my Engineering Journey.
 
 These notes are also published as a documentation site: [pipinn-boob.github.io/Engineering_Journey](https://pipinn-boob.github.io/Engineering_Journey/).
 
+[![Checks](https://github.com/Pipinn-boob/Engineering_Journey/actions/workflows/checks.yml/badge.svg)](https://github.com/Pipinn-boob/Engineering_Journey/actions/workflows/checks.yml) [![Documentation site](https://github.com/Pipinn-boob/Engineering_Journey/actions/workflows/docs.yml/badge.svg)](https://pipinn-boob.github.io/Engineering_Journey/)
+
 ## About Me
 
 I'm Crispin Ngande, a Telecommunications and IT student.
@@ -54,6 +56,9 @@ The study path (free Cisco NetAcad courses first, then MTCNA and CCNA) lives in 
 - [Interview prep](docs/interview-prep.md) — networking Q&A built from my own notes
 - [90-day plan](docs/90-day-plan.md) — December 2026 to February 2027
 - [Résumé template](docs/resume-template.md) and [profile README draft](docs/profile-readme.md)
+- [Windows setup guide](docs/setup-windows.md) — full machine setup, reproducible in ~20 minutes
+- [VS Code workflow](docs/vscode-workflow.md) — the daily pull/commit/sync loop and emergency cheat sheet
+- [Student perks checklist](docs/student-perks-checklist.md) — what the Student Developer Pack unlocks, claim order, and breach vetting
 
 ## Current Focus
 
