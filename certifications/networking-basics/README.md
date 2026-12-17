@@ -66,6 +66,7 @@ use the module to verify and deepen it.
 - [x] Module 8: The Internet Protocol (2026-12-10)
 - [x] Module 9: IPv4 and Network Segmentation (2026-12-14)
 - [x] Module 10: IPv6 Addressing Formats and Rules (2026-12-14)
+- [ ] Module 10: IPv6 Addressing Formats and Rules
 - [ ] Module 11: Dynamic Addressing with DHCP
 - [ ] **Checkpoint Exam: The Internet Protocol** — score:
 
