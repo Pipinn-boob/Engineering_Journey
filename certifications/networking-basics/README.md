@@ -24,10 +24,10 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 11 / 17 — Modules 1–11 complete (latest 2026-12-18) · Part 3 complete — Part 4 underway |
+| Modules completed | 12 / 17 — Modules 1–12 complete (latest 2026-12-18) · Part 4 underway |
 | Checkpoint exams passed | 3 / 5 — Build a Small Network · Network Access · The Internet Protocol (2026-12-18) |
 | Final exam | Not taken |
-| Hours logged | ~24 spent · ~7 h remaining (official estimate) |
+| Hours logged | ~25 spent · ~6 h remaining (official estimate) |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -72,7 +72,7 @@ use the module to verify and deepen it.
 
 ### Part 4 — Moving between networks
 
-- [ ] Module 12: Gateways to Other Networks
+- [x] Module 12: Gateways to Other Networks (2026-12-18)
 - [ ] Module 13: The ARP Process
 - [ ] Module 14: Routing Between Networks
 - [ ] **Checkpoint Exam: Communication Between Networks** — score:
@@ -133,6 +133,7 @@ themselves are arranged in the same order as the course:
 | 2026-12-14 | Completed Module 10: IPv6 Addressing Formats and Rules. | ~1 h (estimate) | Two modules in one day — the IPv6 basics in notes §8 (structure, prefix rules, address types) carried most of the weight; compression shorthand was the only genuinely new muscle. Next: Module 11, Dynamic Addressing with DHCP — notes §10 ready. |
 | 2026-12-18 | Completed Module 11: Dynamic Addressing with DHCP. | ~1 h (estimate) | Notes §10 (DORA: discover, offer, request, acknowledge) carried most of the module; the new detail was relay agents and lease renewal timers. Part 3 is now complete — the territory pre-documented in §8–§11 is fully verified course-side. Next: Checkpoint 3, The Internet Protocol. |
 | 2026-12-18 | Checkpoint Exam: The Internet Protocol — passed at 90% on the first attempt. | ~1 h (estimate) | Broke the multi-attempt pattern of checkpoints 1–2 — the pre-documented §8–§11 territory (IP, IPv6, segmentation, DHCP) paid off exactly as the journal predicted. Part 3 fully closed. Next: Part 4 — Moving between networks, starting with Module 12 (Gateways to Other Networks). |
+| 2026-12-18 | Completed Module 12: Gateways to Other Networks. | ~1 h (estimate) | The gateway as next-hop router — notes §11 (Gateways and NAT) pre-documented this side, so the concept landed immediately; the new depth was the local routing table's role in choosing the gateway and the packet's hop-by-hop path. Next: Module 13, The ARP Process — notes §2 and §6 hold the MAC-layer context. |
 
 ## Checkpoint & quiz scores
 
