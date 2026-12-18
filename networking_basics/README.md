@@ -545,7 +545,7 @@ Networking works because vendors agree on standards:
 
 ## 8. IP Addresses
 
-*Maps to Cisco Networking Basics Module 8 (The Internet Protocol); the IPv6 basics anticipate Module 10.*
+*Maps to Cisco Networking Basics Module 8 (The Internet Protocol) and Module 10 (IPv6 Addressing Formats and Rules).*
 
 An IP address is a logical address used to identify a device on a network.
 
@@ -557,9 +557,27 @@ Example: `192.168.1.10`
 
 ### IPv6
 
-IPv6 uses 128 bits and was introduced to provide a much larger address space than IPv4.
+IPv6 uses 128 bits and was introduced to provide a much larger address space than IPv4. Addresses are written as eight groups of four hexadecimal digits (hextets, 16 bits each) separated by colons.
 
-Example: `2001:db8::1`
+Full form: `2001:0db8:0000:0000:0000:0000:0000:0001`
+
+Two rules shorten an address:
+
+1. **Drop leading zeros** in any hextet: `0db8` becomes `db8`.
+2. **Replace the longest run of consecutive all-zero hextets with a double colon** — used at most once per address, otherwise the compressed form would be ambiguous.
+
+Compressed: `2001:db8::1`
+
+The standard prefix length for an IPv6 subnet is `/64` — the first 64 bits identify the network, the last 64 bits identify the interface. Unlike IPv4, IPv6 has no broadcast address; multicast takes that role.
+
+Common IPv6 address types:
+
+| Type | Range | Purpose |
+| ---- | ----- | ------- |
+| Global unicast | `2000::/3` | Public, Internet-routable — the IPv6 equivalent of a public IPv4 address |
+| Unique local | `FC00::/7` | Private inside an organization — the IPv6 equivalent of the RFC 1918 ranges in [§9](#9-private-and-public-ip-addresses) |
+| Link-local | `FE80::/10` | Auto-configured on every interface, valid only on the local link |
+| Multicast | `FF00::/8` | One-to-many delivery |
 
 ### Subnet Mask
 
@@ -608,6 +626,18 @@ Public IP addresses are globally unique and are assigned by Internet Service Pro
 - Devices inside a LAN use private IP addresses.
 - Routers use NAT to translate private IP addresses into a public IP address.
 - Multiple devices can share one public IP address through NAT.
+
+### Network Segmentation
+
+Segmentation divides one large network into smaller subnets, each its own broadcast domain, joined by routers. Module 9 pairs the address scopes above with the reasons for doing it:
+
+- **Broadcast containment** — in a flat network every host hears every broadcast; smaller subnets shrink that overhead.
+- **Security** — traffic between segments can be filtered at the router, so a guest or IoT segment cannot reach other hosts directly.
+- **Performance and management** — segments reflect real structure (floors, departments, functions) and problems stay local to one segment.
+
+The subnet mask does the dividing: shortening the prefix length per subnet carves the host space into more, smaller subnets. The [subnet calculator project](../projects/subnet-calculator/README.md) automates exactly this arithmetic.
+
+Boundary trap: the private range `172.16.0.0/12` ends at `172.31.255.255`. An address like `172.32.0.1` is **public** — the second octet must fall between 16 and 31 for the address to be private.
 
 ## 10. DHCP
 
