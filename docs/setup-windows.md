@@ -82,6 +82,13 @@ always means the system interpreter is selected instead of the venv.
 If `winget` is awkward, download Python from python.org and tick
 **"Add python.exe to PATH"** on the first installer screen.
 
+> **No winget at all?** Older or LTSC Windows builds lack App Installer.
+> Restore it from the Microsoft Store ("App Installer", then reopen the
+> terminal), or skip winget entirely and install each tool from its
+> vendor page: git-scm.com, cli.github.com, code.visualstudio.com,
+> python.org (with the PATH tick), wireshark.org. The rest of this guide
+> is unchanged — only the downloads differ.
+
 ### Verify — must match CI exactly
 
 ```powershell
