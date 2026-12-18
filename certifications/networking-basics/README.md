@@ -24,10 +24,10 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 10 / 17 — Modules 1–10 complete (latest 2026-12-14) · Part 3 underway |
+| Modules completed | 11 / 17 — Modules 1–11 complete (latest 2026-12-18) · Part 3 complete — Checkpoint 3 next |
 | Checkpoint exams passed | 2 / 5 — Build a Small Network · Network Access (2026-12-09) |
 | Final exam | Not taken |
-| Hours logged | ~22 spent · ~9 h remaining (official estimate) |
+| Hours logged | ~23 spent · ~8 h remaining (official estimate) |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -67,7 +67,7 @@ use the module to verify and deepen it.
 - [x] Module 9: IPv4 and Network Segmentation (2026-12-14)
 - [x] Module 10: IPv6 Addressing Formats and Rules (2026-12-14)
 - [ ] Module 10: IPv6 Addressing Formats and Rules
-- [ ] Module 11: Dynamic Addressing with DHCP
+- [x] Module 11: Dynamic Addressing with DHCP (2026-12-18)
 - [ ] **Checkpoint Exam: The Internet Protocol** — score:
 
 ### Part 4 — Moving between networks
@@ -131,6 +131,7 @@ themselves are arranged in the same order as the course:
 | 2026-12-10 | Completed Module 8: The Internet Protocol. | ~2 h (estimate) | How IP carries packets across networks end to end — notes §8 covered the addressing side, so the module slotted straight into place. Notes also restructured to follow the course order this week. Next: Module 9, IPv4 and Network Segmentation — notes §9 already in place. |
 | 2026-12-14 | Completed Module 9: IPv4 and Network Segmentation. | ~1 h (estimate) | Fast lane — notes §9 (private/public RFC 1918 scopes) pre-dated the module, and the subnet calculator already classifies scope. Segmentation reasoning matched the notes' subnetting sections. Next: Module 10, IPv6 Addressing Formats and Rules — notes §8 holds the IPv6 basics. |
 | 2026-12-14 | Completed Module 10: IPv6 Addressing Formats and Rules. | ~1 h (estimate) | Two modules in one day — the IPv6 basics in notes §8 (structure, prefix rules, address types) carried most of the weight; compression shorthand was the only genuinely new muscle. Next: Module 11, Dynamic Addressing with DHCP — notes §10 ready. |
+| 2026-12-18 | Completed Module 11: Dynamic Addressing with DHCP. | ~1 h (estimate) | Notes §10 (DORA: discover, offer, request, acknowledge) carried most of the module; the new detail was relay agents and lease renewal timers. Part 3 is now complete — the territory pre-documented in §8–§11 is fully verified course-side. Next: Checkpoint 3, The Internet Protocol. |
 
 ## Checkpoint & quiz scores
 
