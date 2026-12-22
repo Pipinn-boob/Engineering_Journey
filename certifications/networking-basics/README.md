@@ -24,6 +24,10 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
+| Modules completed | 12 / 17 — Modules 1–12 complete (latest 2026-12-18) · Part 4 underway |
+| Checkpoint exams passed | 3 / 5 — Build a Small Network · Network Access · The Internet Protocol (2026-12-18) |
+| Final exam | Not taken |
+| Hours logged | ~25 spent · ~6 h remaining (official estimate) |
 | Modules completed | 11 / 17 — Modules 1–11 complete (latest 2026-12-18) · Part 3 complete — Checkpoint 3 next |
 | Checkpoint exams passed | 2 / 5 — Build a Small Network · Network Access (2026-12-09) |
 | Final exam | Not taken |
@@ -68,11 +72,12 @@ use the module to verify and deepen it.
 - [x] Module 10: IPv6 Addressing Formats and Rules (2026-12-14)
 - [ ] Module 10: IPv6 Addressing Formats and Rules
 - [x] Module 11: Dynamic Addressing with DHCP (2026-12-18)
+- [x] **Checkpoint Exam: The Internet Protocol** (2026-12-18) — score: 90% (1st attempt)
 - [ ] **Checkpoint Exam: The Internet Protocol** — score:
 
 ### Part 4 — Moving between networks
 
-- [ ] Module 12: Gateways to Other Networks
+- [x] Module 12: Gateways to Other Networks (2026-12-18)
 - [ ] Module 13: The ARP Process
 - [ ] Module 14: Routing Between Networks
 - [ ] **Checkpoint Exam: Communication Between Networks** — score:
@@ -132,6 +137,8 @@ themselves are arranged in the same order as the course:
 | 2026-12-14 | Completed Module 9: IPv4 and Network Segmentation. | ~1 h (estimate) | Fast lane — notes §9 (private/public RFC 1918 scopes) pre-dated the module, and the subnet calculator already classifies scope. Segmentation reasoning matched the notes' subnetting sections. Next: Module 10, IPv6 Addressing Formats and Rules — notes §8 holds the IPv6 basics. |
 | 2026-12-14 | Completed Module 10: IPv6 Addressing Formats and Rules. | ~1 h (estimate) | Two modules in one day — the IPv6 basics in notes §8 (structure, prefix rules, address types) carried most of the weight; compression shorthand was the only genuinely new muscle. Next: Module 11, Dynamic Addressing with DHCP — notes §10 ready. |
 | 2026-12-18 | Completed Module 11: Dynamic Addressing with DHCP. | ~1 h (estimate) | Notes §10 (DORA: discover, offer, request, acknowledge) carried most of the module; the new detail was relay agents and lease renewal timers. Part 3 is now complete — the territory pre-documented in §8–§11 is fully verified course-side. Next: Checkpoint 3, The Internet Protocol. |
+| 2026-12-18 | Checkpoint Exam: The Internet Protocol — passed at 90% on the first attempt. | ~1 h (estimate) | Broke the multi-attempt pattern of checkpoints 1–2 — the pre-documented §8–§11 territory (IP, IPv6, segmentation, DHCP) paid off exactly as the journal predicted. Part 3 fully closed. Next: Part 4 — Moving between networks, starting with Module 12 (Gateways to Other Networks). |
+| 2026-12-18 | Completed Module 12: Gateways to Other Networks. | ~1 h (estimate) | The gateway as next-hop router — notes §11 (Gateways and NAT) pre-documented this side, so the concept landed immediately; the new depth was the local routing table's role in choosing the gateway and the packet's hop-by-hop path. Next: Module 13, The ARP Process — notes §2 and §6 hold the MAC-layer context. |
 
 ## Checkpoint & quiz scores
 
@@ -139,6 +146,7 @@ themselves are arranged in the same order as the course:
 | ---- | ---------- | ----- | -------- |
 | 2026-12-07 | Checkpoint Exam: Build a Small Network | 80% (1st attempt) → aced on retake | The interactive NetAcad site (structured content, labs, instant feedback) made Part 1 much easier to learn than studying alone would have been — a point for keeping structured platforms in the plan before attempting CCNA self-study. |
 | 2026-12-09 | Checkpoint Exam: Network Access | 76% → 86% → 100% | The functions of the different OSI and TCP/IP layers were confusing at first — especially the Internet and Transport layers — but with enough practice and revision it gets better. Action item: add a side-by-side layer-mapping table to notes §8. |
+| 2026-12-18 | Checkpoint Exam: The Internet Protocol | 90% (1st attempt) | First-attempt pass — the strongest evidence yet that pre-documenting a part before studying it works. Scores so far: 80 → 76/86/100 → 90. Action item: keep Part 4 mapped to notes §11–§14 (gateways/NAT, ARP, firewalls, port forwarding) as each module lands. |
 
 ## When the course is complete
 
