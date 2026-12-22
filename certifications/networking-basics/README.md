@@ -28,6 +28,10 @@ Course facts (verified against the official page):
 | Checkpoint exams passed | 3 / 5 — Build a Small Network · Network Access · The Internet Protocol (2026-12-18) |
 | Final exam | Not taken |
 | Hours logged | ~25 spent · ~6 h remaining (official estimate) |
+| Modules completed | 11 / 17 — Modules 1–11 complete (latest 2026-12-18) · Part 3 complete — Checkpoint 3 next |
+| Checkpoint exams passed | 2 / 5 — Build a Small Network · Network Access (2026-12-09) |
+| Final exam | Not taken |
+| Hours logged | ~23 spent · ~8 h remaining (official estimate) |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -69,6 +73,7 @@ use the module to verify and deepen it.
 - [ ] Module 10: IPv6 Addressing Formats and Rules
 - [x] Module 11: Dynamic Addressing with DHCP (2026-12-18)
 - [x] **Checkpoint Exam: The Internet Protocol** (2026-12-18) — score: 90% (1st attempt)
+- [ ] **Checkpoint Exam: The Internet Protocol** — score:
 
 ### Part 4 — Moving between networks
 
