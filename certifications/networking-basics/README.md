@@ -24,10 +24,10 @@ Course facts (verified against the official page):
 
 | Item | Status |
 | ---- | ------ |
-| Modules completed | 13 / 17 — Modules 1–13 complete (latest 2026-12-25) · Part 4 underway |
+| Modules completed | 14 / 17 — Modules 1–14 complete (latest 2026-12-29) · Part 4 underway |
 | Checkpoint exams passed | 3 / 5 — Build a Small Network · Network Access · The Internet Protocol (2026-12-18) |
 | Final exam | Not taken |
-| Hours logged | ~26 spent · ~5 h remaining (official estimate) |
+| Hours logged | ~27 spent · ~4 h remaining (official estimate) |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -74,7 +74,7 @@ use the module to verify and deepen it.
 
 - [x] Module 12: Gateways to Other Networks (2026-12-18)
 - [x] Module 13: The ARP Process (2026-12-25)
-- [ ] Module 14: Routing Between Networks
+- [x] Module 14: Routing Between Networks (2026-12-29)
 - [ ] **Checkpoint Exam: Communication Between Networks** — score:
 
 ### Part 5 — Transport, applications, tools
@@ -135,6 +135,7 @@ themselves are arranged in the same order as the course:
 | 2026-12-18 | Checkpoint Exam: The Internet Protocol — passed at 90% on the first attempt. | ~1 h (estimate) | Broke the multi-attempt pattern of checkpoints 1–2 — the pre-documented §8–§11 territory (IP, IPv6, segmentation, DHCP) paid off exactly as the journal predicted. Part 3 fully closed. Next: Part 4 — Moving between networks, starting with Module 12 (Gateways to Other Networks). |
 | 2026-12-18 | Completed Module 12: Gateways to Other Networks. | ~1 h (estimate) | The gateway as next-hop router — notes §11 (Gateways and NAT) pre-documented this side, so the concept landed immediately; the new depth was the local routing table's role in choosing the gateway and the packet's hop-by-hop path. Next: Module 13, The ARP Process — notes §2 and §6 hold the MAC-layer context. |
 | 2026-12-25 | Completed Module 13: The ARP Process. | ~1 h (estimate) | ARP maps an IP to a MAC on the local link — notes §2 and §6 carried the MAC side, so the concept landed immediately. The new muscle was the cache lifecycle (request, reply, timeout) and off-network delivery: ARP for the gateway, never for the destination. Next: Module 14, Routing Between Networks — the routing-table thread from Module 12 continues. |
+| 2026-12-29 | Completed Module 14: Routing Between Networks. | ~1 h (estimate) | How routers forward packets between networks — Module 12's gateway thread completed: directly connected vs remote routes, the longest-prefix match choosing among them, and why default routes matter at the network edge. Notes §11 held the NAT/gateway side. Next: Module 15, TCP and UDP — notes §15 is pre-documented territory. |
 
 ## Checkpoint & quiz scores
 
