@@ -26,6 +26,12 @@ Course facts (verified against the official page):
 | ---- | ------ |
 | Modules completed | 14 / 17 — Modules 1–14 complete (latest 2026-12-29) · Part 4 underway |
 | Checkpoint exams passed | 4 / 5 — Build a Small Network · Network Access · The Internet Protocol · Communication Between Networks (2026-12-29) |
+| Modules completed | 12 / 17 — Modules 1–12 complete (latest 2026-12-18) · Part 4 underway |
+| Checkpoint exams passed | 3 / 5 — Build a Small Network · Network Access · The Internet Protocol (2026-12-18) |
+| Final exam | Not taken |
+| Hours logged | ~25 spent · ~6 h remaining (official estimate) |
+| Modules completed | 11 / 17 — Modules 1–11 complete (latest 2026-12-18) · Part 3 complete — Checkpoint 3 next |
+| Checkpoint exams passed | 2 / 5 — Build a Small Network · Network Access (2026-12-09) |
 | Final exam | Not taken |
 | Hours logged | ~28 spent · 3 modules + final exam remaining |
 | Badge | Not earned yet |
@@ -69,6 +75,7 @@ use the module to verify and deepen it.
 - [ ] Module 10: IPv6 Addressing Formats and Rules
 - [x] Module 11: Dynamic Addressing with DHCP (2026-12-18)
 - [x] **Checkpoint Exam: The Internet Protocol** (2026-12-18) — score: 90% (1st attempt)
+- [ ] **Checkpoint Exam: The Internet Protocol** — score:
 
 ### Part 4 — Moving between networks
 
@@ -76,6 +83,9 @@ use the module to verify and deepen it.
 - [x] Module 13: The ARP Process (2026-12-25)
 - [x] Module 14: Routing Between Networks (2026-12-29)
 - [x] **Checkpoint Exam: Communication Between Networks** (2026-12-29) — score: in the 90s (2nd attempt)
+- [ ] Module 13: The ARP Process
+- [ ] Module 14: Routing Between Networks
+- [ ] **Checkpoint Exam: Communication Between Networks** — score:
 
 ### Part 5 — Transport, applications, tools
 
