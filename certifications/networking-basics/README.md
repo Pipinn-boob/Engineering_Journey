@@ -25,9 +25,9 @@ Course facts (verified against the official page):
 | Item | Status |
 | ---- | ------ |
 | Modules completed | 14 / 17 — Modules 1–14 complete (latest 2026-12-29) · Part 4 underway |
-| Checkpoint exams passed | 3 / 5 — Build a Small Network · Network Access · The Internet Protocol (2026-12-18) |
+| Checkpoint exams passed | 4 / 5 — Build a Small Network · Network Access · The Internet Protocol · Communication Between Networks (2026-12-29) |
 | Final exam | Not taken |
-| Hours logged | ~27 spent · ~4 h remaining (official estimate) |
+| Hours logged | ~28 spent · 3 modules + final exam remaining |
 | Badge | Not earned yet |
 
 ## How to log a session (the ritual)
@@ -75,7 +75,7 @@ use the module to verify and deepen it.
 - [x] Module 12: Gateways to Other Networks (2026-12-18)
 - [x] Module 13: The ARP Process (2026-12-25)
 - [x] Module 14: Routing Between Networks (2026-12-29)
-- [ ] **Checkpoint Exam: Communication Between Networks** — score:
+- [x] **Checkpoint Exam: Communication Between Networks** (2026-12-29) — score: in the 90s (2nd attempt)
 
 ### Part 5 — Transport, applications, tools
 
@@ -136,6 +136,7 @@ themselves are arranged in the same order as the course:
 | 2026-12-18 | Completed Module 12: Gateways to Other Networks. | ~1 h (estimate) | The gateway as next-hop router — notes §11 (Gateways and NAT) pre-documented this side, so the concept landed immediately; the new depth was the local routing table's role in choosing the gateway and the packet's hop-by-hop path. Next: Module 13, The ARP Process — notes §2 and §6 hold the MAC-layer context. |
 | 2026-12-25 | Completed Module 13: The ARP Process. | ~1 h (estimate) | ARP maps an IP to a MAC on the local link — notes §2 and §6 carried the MAC side, so the concept landed immediately. The new muscle was the cache lifecycle (request, reply, timeout) and off-network delivery: ARP for the gateway, never for the destination. Next: Module 14, Routing Between Networks — the routing-table thread from Module 12 continues. |
 | 2026-12-29 | Completed Module 14: Routing Between Networks. | ~1 h (estimate) | How routers forward packets between networks — Module 12's gateway thread completed: directly connected vs remote routes, the longest-prefix match choosing among them, and why default routes matter at the network edge. Notes §11 held the NAT/gateway side. Next: Module 15, TCP and UDP — notes §15 is pre-documented territory. |
+| 2026-12-29 | Checkpoint Exam: Communication Between Networks — passed on the second attempt, score in the 90s. | ~1 h (estimate) | The first half of Part 4 closed in one sitting — Module 14 and its checkpoint on the same day, like the December 18 run. The retake was about detail questions, not concepts: the gateway → ARP → routing story held. Next: Module 15, TCP and UDP, then Checkpoint 5 (Protocols for Specific Tasks) and the final exam. |
 
 ## Checkpoint & quiz scores
 
@@ -144,6 +145,7 @@ themselves are arranged in the same order as the course:
 | 2026-12-07 | Checkpoint Exam: Build a Small Network | 80% (1st attempt) → aced on retake | The interactive NetAcad site (structured content, labs, instant feedback) made Part 1 much easier to learn than studying alone would have been — a point for keeping structured platforms in the plan before attempting CCNA self-study. |
 | 2026-12-09 | Checkpoint Exam: Network Access | 76% → 86% → 100% | The functions of the different OSI and TCP/IP layers were confusing at first — especially the Internet and Transport layers — but with enough practice and revision it gets better. Action item: add a side-by-side layer-mapping table to notes §8. |
 | 2026-12-18 | Checkpoint Exam: The Internet Protocol | 90% (1st attempt) | First-attempt pass — the strongest evidence yet that pre-documenting a part before studying it works. Scores so far: 80 → 76/86/100 → 90. Action item: keep Part 4 mapped to notes §11–§14 (gateways/NAT, ARP, firewalls, port forwarding) as each module lands. |
+| 2026-12-29 | Checkpoint Exam: Communication Between Networks | in the 90s (2nd attempt) | The gateway → ARP → routing sequence held together as one story; the retake was on detail questions, not concepts. Scores so far: 80 → 76/86/100 → 90 → 90s. Remaining: Modules 15–17, Checkpoint 5 (Protocols for Specific Tasks), and the final exam. |
 
 ## When the course is complete
 
